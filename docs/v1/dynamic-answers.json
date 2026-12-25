@@ -8,6 +8,15 @@
         ],
         "name": "Jonathan Kreiss-Tomkins"
       },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Nicholas J. Begich",
+            "Begich"
+          ],
+          "name": "Nicholas J. Begich"
+        }
+      },
       "senators": [
         {
           "accepted": [
@@ -782,6 +791,15 @@
           "Meyer"
         ],
         "name": "Matt Meyer"
+      },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Sarah McBride",
+            "McBride"
+          ],
+          "name": "Sarah McBride"
+        }
       },
       "senators": [
         {
@@ -2434,6 +2452,15 @@
         ],
         "name": "Kelly Armstrong"
       },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Julie Fedorchak",
+            "Fedorchak"
+          ],
+          "name": "Julie Fedorchak"
+        }
+      },
       "senators": [
         {
           "accepted": [
@@ -3497,6 +3524,15 @@
         ],
         "name": "Larry Rhoden"
       },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Dusty Johnson",
+            "Johnson"
+          ],
+          "name": "Dusty Johnson"
+        }
+      },
       "senators": [
         {
           "accepted": [
@@ -4057,6 +4093,15 @@
         ],
         "name": "Phil Scott"
       },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Becca Balint",
+            "Balint"
+          ],
+          "name": "Becca Balint"
+        }
+      },
       "senators": [
         {
           "accepted": [
@@ -4303,6 +4348,15 @@
         ],
         "name": "Mark Gordon"
       },
+      "reps_by_district": {
+        "0": {
+          "accepted": [
+            "Harriet M. Hageman",
+            "Hageman"
+          ],
+          "name": "Harriet M. Hageman"
+        }
+      },
       "senators": [
         {
           "accepted": [
@@ -4356,7 +4410,7 @@
       "name": "Mike Johnson"
     }
   },
-  "generated_at": "2026-12-25T13:20:15Z",
+  "generated_at": "2026-12-25T20:00:59Z",
   "schema_version": 1,
   "source": "auto-refresh"
 }
