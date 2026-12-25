@@ -1,0 +1,4362 @@
+{
+  "by_state": {
+    "AK": {
+      "governor": {
+        "accepted": [
+          "Jonathan Kreiss-Tomkins",
+          "Kreiss-Tomkins"
+        ],
+        "name": "Jonathan Kreiss-Tomkins"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Dan Sullivan",
+            "Sullivan"
+          ],
+          "name": "Dan Sullivan"
+        },
+        {
+          "accepted": [
+            "Lisa Murkowski",
+            "Murkowski"
+          ],
+          "name": "Lisa Murkowski"
+        }
+      ]
+    },
+    "AL": {
+      "governor": {
+        "accepted": [
+          "Kay Ivey",
+          "Ivey"
+        ],
+        "name": "Kay Ivey"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Barry Moore",
+            "Moore"
+          ],
+          "name": "Barry Moore"
+        },
+        "2": {
+          "accepted": [
+            "Shomari Figures",
+            "Figures"
+          ],
+          "name": "Shomari Figures"
+        },
+        "3": {
+          "accepted": [
+            "Mike D. Rogers",
+            "Rogers"
+          ],
+          "name": "Mike D. Rogers"
+        },
+        "4": {
+          "accepted": [
+            "Robert B. Aderholt",
+            "Aderholt"
+          ],
+          "name": "Robert B. Aderholt"
+        },
+        "5": {
+          "accepted": [
+            "Dale W. Strong",
+            "Strong"
+          ],
+          "name": "Dale W. Strong"
+        },
+        "6": {
+          "accepted": [
+            "Gary J. Palmer",
+            "Palmer"
+          ],
+          "name": "Gary J. Palmer"
+        },
+        "7": {
+          "accepted": [
+            "Terri A. Sewell",
+            "Sewell"
+          ],
+          "name": "Terri A. Sewell"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Katie Boyd Britt",
+            "Britt"
+          ],
+          "name": "Katie Boyd Britt"
+        },
+        {
+          "accepted": [
+            "Tommy Tuberville",
+            "Tuberville"
+          ],
+          "name": "Tommy Tuberville"
+        }
+      ]
+    },
+    "AR": {
+      "governor": {
+        "accepted": [
+          "Sarah Huckabee Sanders",
+          "Sanders"
+        ],
+        "name": "Sarah Huckabee Sanders"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Eric A. \"Rick\" Crawford",
+            "Crawford"
+          ],
+          "name": "Eric A. \"Rick\" Crawford"
+        },
+        "2": {
+          "accepted": [
+            "J. French Hill",
+            "Hill"
+          ],
+          "name": "J. French Hill"
+        },
+        "3": {
+          "accepted": [
+            "Steve Womack",
+            "Womack"
+          ],
+          "name": "Steve Womack"
+        },
+        "4": {
+          "accepted": [
+            "Bruce Westerman",
+            "Westerman"
+          ],
+          "name": "Bruce Westerman"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John Boozman",
+            "Boozman"
+          ],
+          "name": "John Boozman"
+        },
+        {
+          "accepted": [
+            "Tom Cotton",
+            "Cotton"
+          ],
+          "name": "Tom Cotton"
+        }
+      ]
+    },
+    "AZ": {
+      "governor": {
+        "accepted": [
+          "Katie Hobbs",
+          "Hobbs"
+        ],
+        "name": "Katie Hobbs"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "David Schweikert",
+            "Schweikert"
+          ],
+          "name": "David Schweikert"
+        },
+        "2": {
+          "accepted": [
+            "Elijah Crane",
+            "Crane"
+          ],
+          "name": "Elijah Crane"
+        },
+        "3": {
+          "accepted": [
+            "Yassamin Ansari",
+            "Ansari"
+          ],
+          "name": "Yassamin Ansari"
+        },
+        "4": {
+          "accepted": [
+            "Greg Stanton",
+            "Stanton"
+          ],
+          "name": "Greg Stanton"
+        },
+        "5": {
+          "accepted": [
+            "Andy Biggs",
+            "Biggs"
+          ],
+          "name": "Andy Biggs"
+        },
+        "6": {
+          "accepted": [
+            "Juan Ciscomani",
+            "Ciscomani"
+          ],
+          "name": "Juan Ciscomani"
+        },
+        "7": {
+          "accepted": [
+            "Adelita S. Grijalva",
+            "Grijalva"
+          ],
+          "name": "Adelita S. Grijalva"
+        },
+        "8": {
+          "accepted": [
+            "Abraham J. Hamadeh",
+            "Hamadeh"
+          ],
+          "name": "Abraham J. Hamadeh"
+        },
+        "9": {
+          "accepted": [
+            "Paul A. Gosar",
+            "Gosar"
+          ],
+          "name": "Paul A. Gosar"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Mark Kelly",
+            "Kelly"
+          ],
+          "name": "Mark Kelly"
+        },
+        {
+          "accepted": [
+            "Ruben Gallego",
+            "Gallego"
+          ],
+          "name": "Ruben Gallego"
+        }
+      ]
+    },
+    "CA": {
+      "governor": {
+        "accepted": [
+          "Gavin Newsom",
+          "Newsom"
+        ],
+        "name": "Gavin Newsom"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "James Gallagher",
+            "Gallagher"
+          ],
+          "name": "James Gallagher"
+        },
+        "10": {
+          "accepted": [
+            "Mark DeSaulnier",
+            "DeSaulnier"
+          ],
+          "name": "Mark DeSaulnier"
+        },
+        "11": {
+          "accepted": [
+            "Nancy Pelosi",
+            "Pelosi"
+          ],
+          "name": "Nancy Pelosi"
+        },
+        "12": {
+          "accepted": [
+            "Lateefah Simon",
+            "Simon"
+          ],
+          "name": "Lateefah Simon"
+        },
+        "13": {
+          "accepted": [
+            "Adam Gray",
+            "Gray"
+          ],
+          "name": "Adam Gray"
+        },
+        "14": {
+          "accepted": [
+            "Aisha Wahab",
+            "Wahab"
+          ],
+          "name": "Aisha Wahab"
+        },
+        "15": {
+          "accepted": [
+            "Kevin Mullin",
+            "Mullin"
+          ],
+          "name": "Kevin Mullin"
+        },
+        "16": {
+          "accepted": [
+            "Sam T. Liccardo",
+            "Liccardo"
+          ],
+          "name": "Sam T. Liccardo"
+        },
+        "17": {
+          "accepted": [
+            "Ro Khanna",
+            "Khanna"
+          ],
+          "name": "Ro Khanna"
+        },
+        "18": {
+          "accepted": [
+            "Zoe Lofgren",
+            "Lofgren"
+          ],
+          "name": "Zoe Lofgren"
+        },
+        "19": {
+          "accepted": [
+            "Jimmy Panetta",
+            "Panetta"
+          ],
+          "name": "Jimmy Panetta"
+        },
+        "2": {
+          "accepted": [
+            "Jared Huffman",
+            "Huffman"
+          ],
+          "name": "Jared Huffman"
+        },
+        "20": {
+          "accepted": [
+            "Vince Fong",
+            "Fong"
+          ],
+          "name": "Vince Fong"
+        },
+        "21": {
+          "accepted": [
+            "Jim Costa",
+            "Costa"
+          ],
+          "name": "Jim Costa"
+        },
+        "22": {
+          "accepted": [
+            "David G. Valadao",
+            "Valadao"
+          ],
+          "name": "David G. Valadao"
+        },
+        "23": {
+          "accepted": [
+            "Jay Obernolte",
+            "Obernolte"
+          ],
+          "name": "Jay Obernolte"
+        },
+        "24": {
+          "accepted": [
+            "Salud O. Carbajal",
+            "Carbajal"
+          ],
+          "name": "Salud O. Carbajal"
+        },
+        "25": {
+          "accepted": [
+            "Raul Ruiz",
+            "Ruiz"
+          ],
+          "name": "Raul Ruiz"
+        },
+        "26": {
+          "accepted": [
+            "Julia Brownley",
+            "Brownley"
+          ],
+          "name": "Julia Brownley"
+        },
+        "27": {
+          "accepted": [
+            "George Whitesides",
+            "Whitesides"
+          ],
+          "name": "George Whitesides"
+        },
+        "28": {
+          "accepted": [
+            "Judy Chu",
+            "Chu"
+          ],
+          "name": "Judy Chu"
+        },
+        "29": {
+          "accepted": [
+            "Luz M. Rivas",
+            "Rivas"
+          ],
+          "name": "Luz M. Rivas"
+        },
+        "3": {
+          "accepted": [
+            "Kevin Kiley",
+            "Kiley"
+          ],
+          "name": "Kevin Kiley"
+        },
+        "30": {
+          "accepted": [
+            "Laura Friedman",
+            "Friedman"
+          ],
+          "name": "Laura Friedman"
+        },
+        "31": {
+          "accepted": [
+            "Gilbert Ray Cisneros",
+            "Cisneros"
+          ],
+          "name": "Gilbert Ray Cisneros"
+        },
+        "32": {
+          "accepted": [
+            "Brad Sherman",
+            "Sherman"
+          ],
+          "name": "Brad Sherman"
+        },
+        "33": {
+          "accepted": [
+            "Pete Aguilar",
+            "Aguilar"
+          ],
+          "name": "Pete Aguilar"
+        },
+        "35": {
+          "accepted": [
+            "Norma J. Torres",
+            "Torres"
+          ],
+          "name": "Norma J. Torres"
+        },
+        "36": {
+          "accepted": [
+            "Ted Lieu",
+            "Lieu"
+          ],
+          "name": "Ted Lieu"
+        },
+        "37": {
+          "accepted": [
+            "Sydney Kamlager-Dove",
+            "Kamlager-Dove"
+          ],
+          "name": "Sydney Kamlager-Dove"
+        },
+        "38": {
+          "accepted": [
+            "Linda T. S\u00e1nchez",
+            "S\u00e1nchez"
+          ],
+          "name": "Linda T. S\u00e1nchez"
+        },
+        "39": {
+          "accepted": [
+            "Mark Takano",
+            "Takano"
+          ],
+          "name": "Mark Takano"
+        },
+        "4": {
+          "accepted": [
+            "Mike Thompson",
+            "Thompson"
+          ],
+          "name": "Mike Thompson"
+        },
+        "40": {
+          "accepted": [
+            "Young Kim",
+            "Kim"
+          ],
+          "name": "Young Kim"
+        },
+        "41": {
+          "accepted": [
+            "Ken Calvert",
+            "Calvert"
+          ],
+          "name": "Ken Calvert"
+        },
+        "42": {
+          "accepted": [
+            "Robert Garcia",
+            "Garcia"
+          ],
+          "name": "Robert Garcia"
+        },
+        "43": {
+          "accepted": [
+            "Maxine Waters",
+            "Waters"
+          ],
+          "name": "Maxine Waters"
+        },
+        "44": {
+          "accepted": [
+            "Nanette Diaz Barrag\u00e1n",
+            "Barrag\u00e1n"
+          ],
+          "name": "Nanette Diaz Barrag\u00e1n"
+        },
+        "45": {
+          "accepted": [
+            "Derek Tran",
+            "Tran"
+          ],
+          "name": "Derek Tran"
+        },
+        "46": {
+          "accepted": [
+            "J. Luis Correa",
+            "Correa"
+          ],
+          "name": "J. Luis Correa"
+        },
+        "47": {
+          "accepted": [
+            "Dave Min",
+            "Min"
+          ],
+          "name": "Dave Min"
+        },
+        "48": {
+          "accepted": [
+            "Darrell Issa",
+            "Issa"
+          ],
+          "name": "Darrell Issa"
+        },
+        "49": {
+          "accepted": [
+            "Mike Levin",
+            "Levin"
+          ],
+          "name": "Mike Levin"
+        },
+        "5": {
+          "accepted": [
+            "Tom McClintock",
+            "McClintock"
+          ],
+          "name": "Tom McClintock"
+        },
+        "50": {
+          "accepted": [
+            "Scott H. Peters",
+            "Peters"
+          ],
+          "name": "Scott H. Peters"
+        },
+        "51": {
+          "accepted": [
+            "Sara Jacobs",
+            "Jacobs"
+          ],
+          "name": "Sara Jacobs"
+        },
+        "52": {
+          "accepted": [
+            "Juan Vargas",
+            "Vargas"
+          ],
+          "name": "Juan Vargas"
+        },
+        "6": {
+          "accepted": [
+            "Ami Bera",
+            "Bera"
+          ],
+          "name": "Ami Bera"
+        },
+        "7": {
+          "accepted": [
+            "Doris O. Matsui",
+            "Matsui"
+          ],
+          "name": "Doris O. Matsui"
+        },
+        "8": {
+          "accepted": [
+            "John Garamendi",
+            "Garamendi"
+          ],
+          "name": "John Garamendi"
+        },
+        "9": {
+          "accepted": [
+            "Josh Harder",
+            "Harder"
+          ],
+          "name": "Josh Harder"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Adam B. Schiff",
+            "Schiff"
+          ],
+          "name": "Adam B. Schiff"
+        },
+        {
+          "accepted": [
+            "Alex Padilla",
+            "Padilla"
+          ],
+          "name": "Alex Padilla"
+        }
+      ]
+    },
+    "CO": {
+      "governor": {
+        "accepted": [
+          "Jared Polis",
+          "Polis"
+        ],
+        "name": "Jared Polis"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Diana DeGette",
+            "DeGette"
+          ],
+          "name": "Diana DeGette"
+        },
+        "2": {
+          "accepted": [
+            "Joe Neguse",
+            "Neguse"
+          ],
+          "name": "Joe Neguse"
+        },
+        "3": {
+          "accepted": [
+            "Jeff Hurd",
+            "Hurd"
+          ],
+          "name": "Jeff Hurd"
+        },
+        "4": {
+          "accepted": [
+            "Lauren Boebert",
+            "Boebert"
+          ],
+          "name": "Lauren Boebert"
+        },
+        "5": {
+          "accepted": [
+            "Jeff Crank",
+            "Crank"
+          ],
+          "name": "Jeff Crank"
+        },
+        "6": {
+          "accepted": [
+            "Jason Crow",
+            "Crow"
+          ],
+          "name": "Jason Crow"
+        },
+        "7": {
+          "accepted": [
+            "Brittany Pettersen",
+            "Pettersen"
+          ],
+          "name": "Brittany Pettersen"
+        },
+        "8": {
+          "accepted": [
+            "Gabe Evans",
+            "Evans"
+          ],
+          "name": "Gabe Evans"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John W. Hickenlooper",
+            "Hickenlooper"
+          ],
+          "name": "John W. Hickenlooper"
+        },
+        {
+          "accepted": [
+            "Michael F. Bennet",
+            "Bennet"
+          ],
+          "name": "Michael F. Bennet"
+        }
+      ]
+    },
+    "CT": {
+      "governor": {
+        "accepted": [
+          "Ned Lamont",
+          "Lamont"
+        ],
+        "name": "Ned Lamont"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "John B. Larson",
+            "Larson"
+          ],
+          "name": "John B. Larson"
+        },
+        "2": {
+          "accepted": [
+            "Joe Courtney",
+            "Courtney"
+          ],
+          "name": "Joe Courtney"
+        },
+        "3": {
+          "accepted": [
+            "Rosa L. DeLauro",
+            "DeLauro"
+          ],
+          "name": "Rosa L. DeLauro"
+        },
+        "4": {
+          "accepted": [
+            "James A. Himes",
+            "Himes"
+          ],
+          "name": "James A. Himes"
+        },
+        "5": {
+          "accepted": [
+            "Jahana Hayes",
+            "Hayes"
+          ],
+          "name": "Jahana Hayes"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Christopher Murphy",
+            "Murphy"
+          ],
+          "name": "Christopher Murphy"
+        },
+        {
+          "accepted": [
+            "Richard Blumenthal",
+            "Blumenthal"
+          ],
+          "name": "Richard Blumenthal"
+        }
+      ]
+    },
+    "DE": {
+      "governor": {
+        "accepted": [
+          "Matt Meyer",
+          "Meyer"
+        ],
+        "name": "Matt Meyer"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Christopher A. Coons",
+            "Coons"
+          ],
+          "name": "Christopher A. Coons"
+        },
+        {
+          "accepted": [
+            "Lisa Blunt Rochester",
+            "Rochester"
+          ],
+          "name": "Lisa Blunt Rochester"
+        }
+      ]
+    },
+    "FL": {
+      "governor": {
+        "accepted": [
+          "Ron DeSantis",
+          "DeSantis"
+        ],
+        "name": "Ron DeSantis"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Jimmy Patronis",
+            "Patronis"
+          ],
+          "name": "Jimmy Patronis"
+        },
+        "10": {
+          "accepted": [
+            "Maxwell Frost",
+            "Frost"
+          ],
+          "name": "Maxwell Frost"
+        },
+        "11": {
+          "accepted": [
+            "Daniel Webster",
+            "Webster"
+          ],
+          "name": "Daniel Webster"
+        },
+        "12": {
+          "accepted": [
+            "Gus M. Bilirakis",
+            "Bilirakis"
+          ],
+          "name": "Gus M. Bilirakis"
+        },
+        "13": {
+          "accepted": [
+            "Anna Paulina Luna",
+            "Luna"
+          ],
+          "name": "Anna Paulina Luna"
+        },
+        "14": {
+          "accepted": [
+            "Kathy Castor",
+            "Castor"
+          ],
+          "name": "Kathy Castor"
+        },
+        "15": {
+          "accepted": [
+            "Laurel M. Lee",
+            "Lee"
+          ],
+          "name": "Laurel M. Lee"
+        },
+        "16": {
+          "accepted": [
+            "Vern Buchanan",
+            "Buchanan"
+          ],
+          "name": "Vern Buchanan"
+        },
+        "17": {
+          "accepted": [
+            "W. Gregory Steube",
+            "Steube"
+          ],
+          "name": "W. Gregory Steube"
+        },
+        "18": {
+          "accepted": [
+            "Scott Franklin",
+            "Franklin"
+          ],
+          "name": "Scott Franklin"
+        },
+        "19": {
+          "accepted": [
+            "Byron Donalds",
+            "Donalds"
+          ],
+          "name": "Byron Donalds"
+        },
+        "2": {
+          "accepted": [
+            "Neal P. Dunn",
+            "Dunn"
+          ],
+          "name": "Neal P. Dunn"
+        },
+        "21": {
+          "accepted": [
+            "Brian J. Mast",
+            "Mast"
+          ],
+          "name": "Brian J. Mast"
+        },
+        "22": {
+          "accepted": [
+            "Lois Frankel",
+            "Frankel"
+          ],
+          "name": "Lois Frankel"
+        },
+        "23": {
+          "accepted": [
+            "Jared Moskowitz",
+            "Moskowitz"
+          ],
+          "name": "Jared Moskowitz"
+        },
+        "24": {
+          "accepted": [
+            "Frederica S. Wilson",
+            "Wilson"
+          ],
+          "name": "Frederica S. Wilson"
+        },
+        "25": {
+          "accepted": [
+            "Debbie Wasserman Schultz",
+            "Schultz"
+          ],
+          "name": "Debbie Wasserman Schultz"
+        },
+        "26": {
+          "accepted": [
+            "Mario Diaz-Balart",
+            "Diaz-Balart"
+          ],
+          "name": "Mario Diaz-Balart"
+        },
+        "27": {
+          "accepted": [
+            "Maria Elvira Salazar",
+            "Salazar"
+          ],
+          "name": "Maria Elvira Salazar"
+        },
+        "28": {
+          "accepted": [
+            "Carlos A. Gimenez",
+            "Gimenez"
+          ],
+          "name": "Carlos A. Gimenez"
+        },
+        "3": {
+          "accepted": [
+            "Kat Cammack",
+            "Cammack"
+          ],
+          "name": "Kat Cammack"
+        },
+        "4": {
+          "accepted": [
+            "Aaron Bean",
+            "Bean"
+          ],
+          "name": "Aaron Bean"
+        },
+        "5": {
+          "accepted": [
+            "John H. Rutherford",
+            "Rutherford"
+          ],
+          "name": "John H. Rutherford"
+        },
+        "6": {
+          "accepted": [
+            "Randy Fine",
+            "Fine"
+          ],
+          "name": "Randy Fine"
+        },
+        "7": {
+          "accepted": [
+            "Cory Mills",
+            "Mills"
+          ],
+          "name": "Cory Mills"
+        },
+        "8": {
+          "accepted": [
+            "Mike Haridopolos",
+            "Haridopolos"
+          ],
+          "name": "Mike Haridopolos"
+        },
+        "9": {
+          "accepted": [
+            "Darren Soto",
+            "Soto"
+          ],
+          "name": "Darren Soto"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Ashley Moody",
+            "Moody"
+          ],
+          "name": "Ashley Moody"
+        },
+        {
+          "accepted": [
+            "Rick Scott",
+            "Scott"
+          ],
+          "name": "Rick Scott"
+        }
+      ]
+    },
+    "GA": {
+      "governor": {
+        "accepted": [
+          "Brian Kemp",
+          "Kemp"
+        ],
+        "name": "Brian Kemp"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Earl L. \"Buddy\" Carter",
+            "Carter"
+          ],
+          "name": "Earl L. \"Buddy\" Carter"
+        },
+        "10": {
+          "accepted": [
+            "Mike Collins",
+            "Collins"
+          ],
+          "name": "Mike Collins"
+        },
+        "11": {
+          "accepted": [
+            "Barry Loudermilk",
+            "Loudermilk"
+          ],
+          "name": "Barry Loudermilk"
+        },
+        "12": {
+          "accepted": [
+            "Rick W. Allen",
+            "Allen"
+          ],
+          "name": "Rick W. Allen"
+        },
+        "13": {
+          "accepted": [
+            "Everton Blair",
+            "Blair"
+          ],
+          "name": "Everton Blair"
+        },
+        "14": {
+          "accepted": [
+            "Clay Fuller",
+            "Fuller"
+          ],
+          "name": "Clay Fuller"
+        },
+        "2": {
+          "accepted": [
+            "Sanford D. Bishop",
+            "Bishop"
+          ],
+          "name": "Sanford D. Bishop"
+        },
+        "3": {
+          "accepted": [
+            "Brian Jack",
+            "Jack"
+          ],
+          "name": "Brian Jack"
+        },
+        "4": {
+          "accepted": [
+            "Henry C. \"Hank\" Johnson",
+            "Johnson"
+          ],
+          "name": "Henry C. \"Hank\" Johnson"
+        },
+        "5": {
+          "accepted": [
+            "Nikema Williams",
+            "Williams"
+          ],
+          "name": "Nikema Williams"
+        },
+        "6": {
+          "accepted": [
+            "Lucy McBath",
+            "McBath"
+          ],
+          "name": "Lucy McBath"
+        },
+        "7": {
+          "accepted": [
+            "Richard McCormick",
+            "McCormick"
+          ],
+          "name": "Richard McCormick"
+        },
+        "8": {
+          "accepted": [
+            "Austin Scott",
+            "Scott"
+          ],
+          "name": "Austin Scott"
+        },
+        "9": {
+          "accepted": [
+            "Andrew S. Clyde",
+            "Clyde"
+          ],
+          "name": "Andrew S. Clyde"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jon Ossoff",
+            "Ossoff"
+          ],
+          "name": "Jon Ossoff"
+        },
+        {
+          "accepted": [
+            "Raphael G. Warnock",
+            "Warnock"
+          ],
+          "name": "Raphael G. Warnock"
+        }
+      ]
+    },
+    "HI": {
+      "governor": {
+        "accepted": [
+          "Josh Green",
+          "Green"
+        ],
+        "name": "Josh Green"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Ed Case",
+            "Case"
+          ],
+          "name": "Ed Case"
+        },
+        "2": {
+          "accepted": [
+            "Jill N. Tokuda",
+            "Tokuda"
+          ],
+          "name": "Jill N. Tokuda"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Brian Schatz",
+            "Schatz"
+          ],
+          "name": "Brian Schatz"
+        },
+        {
+          "accepted": [
+            "Mazie K. Hirono",
+            "Hirono"
+          ],
+          "name": "Mazie K. Hirono"
+        }
+      ]
+    },
+    "IA": {
+      "governor": {
+        "accepted": [
+          "Kim Reynolds",
+          "Reynolds"
+        ],
+        "name": "Kim Reynolds"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Mariannette Miller-Meeks",
+            "Miller-Meeks"
+          ],
+          "name": "Mariannette Miller-Meeks"
+        },
+        "2": {
+          "accepted": [
+            "Ashley Hinson",
+            "Hinson"
+          ],
+          "name": "Ashley Hinson"
+        },
+        "3": {
+          "accepted": [
+            "Zachary Nunn",
+            "Nunn"
+          ],
+          "name": "Zachary Nunn"
+        },
+        "4": {
+          "accepted": [
+            "Randy Feenstra",
+            "Feenstra"
+          ],
+          "name": "Randy Feenstra"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Chuck Grassley",
+            "Grassley"
+          ],
+          "name": "Chuck Grassley"
+        },
+        {
+          "accepted": [
+            "Joni Ernst",
+            "Ernst"
+          ],
+          "name": "Joni Ernst"
+        }
+      ]
+    },
+    "ID": {
+      "governor": {
+        "accepted": [
+          "Brad Little",
+          "Little"
+        ],
+        "name": "Brad Little"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Russ Fulcher",
+            "Fulcher"
+          ],
+          "name": "Russ Fulcher"
+        },
+        "2": {
+          "accepted": [
+            "Michael K. Simpson",
+            "Simpson"
+          ],
+          "name": "Michael K. Simpson"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "James E. Risch",
+            "Risch"
+          ],
+          "name": "James E. Risch"
+        },
+        {
+          "accepted": [
+            "Mike Crapo",
+            "Crapo"
+          ],
+          "name": "Mike Crapo"
+        }
+      ]
+    },
+    "IL": {
+      "governor": {
+        "accepted": [
+          "JB Pritzker",
+          "Pritzker"
+        ],
+        "name": "JB Pritzker"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Jonathan L. Jackson",
+            "Jackson"
+          ],
+          "name": "Jonathan L. Jackson"
+        },
+        "10": {
+          "accepted": [
+            "Bradley Scott Schneider",
+            "Schneider"
+          ],
+          "name": "Bradley Scott Schneider"
+        },
+        "11": {
+          "accepted": [
+            "Bill Foster",
+            "Foster"
+          ],
+          "name": "Bill Foster"
+        },
+        "12": {
+          "accepted": [
+            "Mike Bost",
+            "Bost"
+          ],
+          "name": "Mike Bost"
+        },
+        "13": {
+          "accepted": [
+            "Nikki Budzinski",
+            "Budzinski"
+          ],
+          "name": "Nikki Budzinski"
+        },
+        "14": {
+          "accepted": [
+            "Lauren Underwood",
+            "Underwood"
+          ],
+          "name": "Lauren Underwood"
+        },
+        "15": {
+          "accepted": [
+            "Mary E. Miller",
+            "Miller"
+          ],
+          "name": "Mary E. Miller"
+        },
+        "16": {
+          "accepted": [
+            "Darin LaHood",
+            "LaHood"
+          ],
+          "name": "Darin LaHood"
+        },
+        "17": {
+          "accepted": [
+            "Eric Sorensen",
+            "Sorensen"
+          ],
+          "name": "Eric Sorensen"
+        },
+        "2": {
+          "accepted": [
+            "Robin L. Kelly",
+            "Kelly"
+          ],
+          "name": "Robin L. Kelly"
+        },
+        "3": {
+          "accepted": [
+            "Delia C. Ramirez",
+            "Ramirez"
+          ],
+          "name": "Delia C. Ramirez"
+        },
+        "4": {
+          "accepted": [
+            "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+            "Garc\u00eda"
+          ],
+          "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda"
+        },
+        "5": {
+          "accepted": [
+            "Mike Quigley",
+            "Quigley"
+          ],
+          "name": "Mike Quigley"
+        },
+        "6": {
+          "accepted": [
+            "Sean Casten",
+            "Casten"
+          ],
+          "name": "Sean Casten"
+        },
+        "7": {
+          "accepted": [
+            "Danny K. Davis",
+            "Davis"
+          ],
+          "name": "Danny K. Davis"
+        },
+        "8": {
+          "accepted": [
+            "Raja Krishnamoorthi",
+            "Krishnamoorthi"
+          ],
+          "name": "Raja Krishnamoorthi"
+        },
+        "9": {
+          "accepted": [
+            "Janice D. Schakowsky",
+            "Schakowsky"
+          ],
+          "name": "Janice D. Schakowsky"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Richard J. Durbin",
+            "Durbin"
+          ],
+          "name": "Richard J. Durbin"
+        },
+        {
+          "accepted": [
+            "Tammy Duckworth",
+            "Duckworth"
+          ],
+          "name": "Tammy Duckworth"
+        }
+      ]
+    },
+    "IN": {
+      "governor": {
+        "accepted": [
+          "Mike Braun",
+          "Braun"
+        ],
+        "name": "Mike Braun"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Frank J. Mrvan",
+            "Mrvan"
+          ],
+          "name": "Frank J. Mrvan"
+        },
+        "2": {
+          "accepted": [
+            "Rudy Yakym",
+            "Yakym"
+          ],
+          "name": "Rudy Yakym"
+        },
+        "3": {
+          "accepted": [
+            "Marlin A. Stutzman",
+            "Stutzman"
+          ],
+          "name": "Marlin A. Stutzman"
+        },
+        "4": {
+          "accepted": [
+            "James R. Baird",
+            "Baird"
+          ],
+          "name": "James R. Baird"
+        },
+        "5": {
+          "accepted": [
+            "Victoria Spartz",
+            "Spartz"
+          ],
+          "name": "Victoria Spartz"
+        },
+        "6": {
+          "accepted": [
+            "Jefferson Shreve",
+            "Shreve"
+          ],
+          "name": "Jefferson Shreve"
+        },
+        "7": {
+          "accepted": [
+            "Andr\u00e9 Carson",
+            "Carson"
+          ],
+          "name": "Andr\u00e9 Carson"
+        },
+        "8": {
+          "accepted": [
+            "Mark B. Messmer",
+            "Messmer"
+          ],
+          "name": "Mark B. Messmer"
+        },
+        "9": {
+          "accepted": [
+            "Erin Houchin",
+            "Houchin"
+          ],
+          "name": "Erin Houchin"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jim Banks",
+            "Banks"
+          ],
+          "name": "Jim Banks"
+        },
+        {
+          "accepted": [
+            "Todd Young",
+            "Young"
+          ],
+          "name": "Todd Young"
+        }
+      ]
+    },
+    "KS": {
+      "governor": {
+        "accepted": [
+          "Laura Kelly",
+          "Kelly"
+        ],
+        "name": "Laura Kelly"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Tracey Mann",
+            "Mann"
+          ],
+          "name": "Tracey Mann"
+        },
+        "2": {
+          "accepted": [
+            "Derek Schmidt",
+            "Schmidt"
+          ],
+          "name": "Derek Schmidt"
+        },
+        "3": {
+          "accepted": [
+            "Sharice Davids",
+            "Davids"
+          ],
+          "name": "Sharice Davids"
+        },
+        "4": {
+          "accepted": [
+            "Ron Estes",
+            "Estes"
+          ],
+          "name": "Ron Estes"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jerry Moran",
+            "Moran"
+          ],
+          "name": "Jerry Moran"
+        },
+        {
+          "accepted": [
+            "Roger Marshall",
+            "Marshall"
+          ],
+          "name": "Roger Marshall"
+        }
+      ]
+    },
+    "KY": {
+      "governor": {
+        "accepted": [
+          "Andy Beshear",
+          "Beshear"
+        ],
+        "name": "Andy Beshear"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "James Comer",
+            "Comer"
+          ],
+          "name": "James Comer"
+        },
+        "2": {
+          "accepted": [
+            "Brett Guthrie",
+            "Guthrie"
+          ],
+          "name": "Brett Guthrie"
+        },
+        "3": {
+          "accepted": [
+            "Morgan McGarvey",
+            "McGarvey"
+          ],
+          "name": "Morgan McGarvey"
+        },
+        "4": {
+          "accepted": [
+            "Thomas Massie",
+            "Massie"
+          ],
+          "name": "Thomas Massie"
+        },
+        "5": {
+          "accepted": [
+            "Harold Rogers",
+            "Rogers"
+          ],
+          "name": "Harold Rogers"
+        },
+        "6": {
+          "accepted": [
+            "Andy Barr",
+            "Barr"
+          ],
+          "name": "Andy Barr"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Mitch McConnell",
+            "McConnell"
+          ],
+          "name": "Mitch McConnell"
+        },
+        {
+          "accepted": [
+            "Rand Paul",
+            "Paul"
+          ],
+          "name": "Rand Paul"
+        }
+      ]
+    },
+    "LA": {
+      "governor": {
+        "accepted": [
+          "Jeff Landry",
+          "Landry"
+        ],
+        "name": "Jeff Landry"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Steve Scalise",
+            "Scalise"
+          ],
+          "name": "Steve Scalise"
+        },
+        "2": {
+          "accepted": [
+            "Troy A. Carter",
+            "Carter"
+          ],
+          "name": "Troy A. Carter"
+        },
+        "3": {
+          "accepted": [
+            "Clay Higgins",
+            "Higgins"
+          ],
+          "name": "Clay Higgins"
+        },
+        "4": {
+          "accepted": [
+            "Mike Johnson",
+            "Johnson"
+          ],
+          "name": "Mike Johnson"
+        },
+        "5": {
+          "accepted": [
+            "Julia Letlow",
+            "Letlow"
+          ],
+          "name": "Julia Letlow"
+        },
+        "6": {
+          "accepted": [
+            "Cleo Fields",
+            "Fields"
+          ],
+          "name": "Cleo Fields"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Bill Cassidy",
+            "Cassidy"
+          ],
+          "name": "Bill Cassidy"
+        },
+        {
+          "accepted": [
+            "John Kennedy",
+            "Kennedy"
+          ],
+          "name": "John Kennedy"
+        }
+      ]
+    },
+    "MA": {
+      "governor": {
+        "accepted": [
+          "Maura Healey",
+          "Healey"
+        ],
+        "name": "Maura Healey"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Richard E. Neal",
+            "Neal"
+          ],
+          "name": "Richard E. Neal"
+        },
+        "2": {
+          "accepted": [
+            "James P. McGovern",
+            "McGovern"
+          ],
+          "name": "James P. McGovern"
+        },
+        "3": {
+          "accepted": [
+            "Lori Trahan",
+            "Trahan"
+          ],
+          "name": "Lori Trahan"
+        },
+        "4": {
+          "accepted": [
+            "Jake Auchincloss",
+            "Auchincloss"
+          ],
+          "name": "Jake Auchincloss"
+        },
+        "5": {
+          "accepted": [
+            "Katherine M. Clark",
+            "Clark"
+          ],
+          "name": "Katherine M. Clark"
+        },
+        "6": {
+          "accepted": [
+            "Seth Moulton",
+            "Moulton"
+          ],
+          "name": "Seth Moulton"
+        },
+        "7": {
+          "accepted": [
+            "Ayanna Pressley",
+            "Pressley"
+          ],
+          "name": "Ayanna Pressley"
+        },
+        "8": {
+          "accepted": [
+            "Stephen F. Lynch",
+            "Lynch"
+          ],
+          "name": "Stephen F. Lynch"
+        },
+        "9": {
+          "accepted": [
+            "William R. Keating",
+            "Keating"
+          ],
+          "name": "William R. Keating"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Edward J. Markey",
+            "Markey"
+          ],
+          "name": "Edward J. Markey"
+        },
+        {
+          "accepted": [
+            "Elizabeth Warren",
+            "Warren"
+          ],
+          "name": "Elizabeth Warren"
+        }
+      ]
+    },
+    "MD": {
+      "governor": {
+        "accepted": [
+          "Wes Moore",
+          "Moore"
+        ],
+        "name": "Wes Moore"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Andy Harris",
+            "Harris"
+          ],
+          "name": "Andy Harris"
+        },
+        "2": {
+          "accepted": [
+            "Johnny Olszewski",
+            "Olszewski"
+          ],
+          "name": "Johnny Olszewski"
+        },
+        "3": {
+          "accepted": [
+            "Sarah Elfreth",
+            "Elfreth"
+          ],
+          "name": "Sarah Elfreth"
+        },
+        "4": {
+          "accepted": [
+            "Glenn Ivey",
+            "Ivey"
+          ],
+          "name": "Glenn Ivey"
+        },
+        "5": {
+          "accepted": [
+            "Steny H. Hoyer",
+            "Hoyer"
+          ],
+          "name": "Steny H. Hoyer"
+        },
+        "6": {
+          "accepted": [
+            "April McClain Delaney",
+            "Delaney"
+          ],
+          "name": "April McClain Delaney"
+        },
+        "7": {
+          "accepted": [
+            "Kweisi Mfume",
+            "Mfume"
+          ],
+          "name": "Kweisi Mfume"
+        },
+        "8": {
+          "accepted": [
+            "Jamie Raskin",
+            "Raskin"
+          ],
+          "name": "Jamie Raskin"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Angela D. Alsobrooks",
+            "Alsobrooks"
+          ],
+          "name": "Angela D. Alsobrooks"
+        },
+        {
+          "accepted": [
+            "Chris Van Hollen",
+            "Hollen"
+          ],
+          "name": "Chris Van Hollen"
+        }
+      ]
+    },
+    "ME": {
+      "governor": {
+        "accepted": [
+          "Janet Mills",
+          "Mills"
+        ],
+        "name": "Janet Mills"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Chellie Pingree",
+            "Pingree"
+          ],
+          "name": "Chellie Pingree"
+        },
+        "2": {
+          "accepted": [
+            "Jared F. Golden",
+            "Golden"
+          ],
+          "name": "Jared F. Golden"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Angus S., Jr. King",
+            "King"
+          ],
+          "name": "Angus S., Jr. King"
+        },
+        {
+          "accepted": [
+            "Susan M. Collins",
+            "Collins"
+          ],
+          "name": "Susan M. Collins"
+        }
+      ]
+    },
+    "MI": {
+      "governor": {
+        "accepted": [
+          "Gretchen Whitmer",
+          "Whitmer"
+        ],
+        "name": "Gretchen Whitmer"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Jack Bergman",
+            "Bergman"
+          ],
+          "name": "Jack Bergman"
+        },
+        "10": {
+          "accepted": [
+            "John James",
+            "James"
+          ],
+          "name": "John James"
+        },
+        "11": {
+          "accepted": [
+            "Haley M. Stevens",
+            "Stevens"
+          ],
+          "name": "Haley M. Stevens"
+        },
+        "12": {
+          "accepted": [
+            "Rashida Tlaib",
+            "Tlaib"
+          ],
+          "name": "Rashida Tlaib"
+        },
+        "13": {
+          "accepted": [
+            "Shri Thanedar",
+            "Thanedar"
+          ],
+          "name": "Shri Thanedar"
+        },
+        "2": {
+          "accepted": [
+            "John R. Moolenaar",
+            "Moolenaar"
+          ],
+          "name": "John R. Moolenaar"
+        },
+        "3": {
+          "accepted": [
+            "Hillary J. Scholten",
+            "Scholten"
+          ],
+          "name": "Hillary J. Scholten"
+        },
+        "4": {
+          "accepted": [
+            "Bill Huizenga",
+            "Huizenga"
+          ],
+          "name": "Bill Huizenga"
+        },
+        "5": {
+          "accepted": [
+            "Tim Walberg",
+            "Walberg"
+          ],
+          "name": "Tim Walberg"
+        },
+        "6": {
+          "accepted": [
+            "Debbie Dingell",
+            "Dingell"
+          ],
+          "name": "Debbie Dingell"
+        },
+        "7": {
+          "accepted": [
+            "Tom Barrett",
+            "Barrett"
+          ],
+          "name": "Tom Barrett"
+        },
+        "8": {
+          "accepted": [
+            "Kristen McDonald Rivet",
+            "Rivet"
+          ],
+          "name": "Kristen McDonald Rivet"
+        },
+        "9": {
+          "accepted": [
+            "Lisa C. McClain",
+            "McClain"
+          ],
+          "name": "Lisa C. McClain"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Elissa Slotkin",
+            "Slotkin"
+          ],
+          "name": "Elissa Slotkin"
+        },
+        {
+          "accepted": [
+            "Gary C. Peters",
+            "Peters"
+          ],
+          "name": "Gary C. Peters"
+        }
+      ]
+    },
+    "MN": {
+      "governor": {
+        "accepted": [
+          "Tim Walz",
+          "Walz"
+        ],
+        "name": "Tim Walz"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Brad Finstad",
+            "Finstad"
+          ],
+          "name": "Brad Finstad"
+        },
+        "2": {
+          "accepted": [
+            "Angie Craig",
+            "Craig"
+          ],
+          "name": "Angie Craig"
+        },
+        "3": {
+          "accepted": [
+            "Kelly Morrison",
+            "Morrison"
+          ],
+          "name": "Kelly Morrison"
+        },
+        "4": {
+          "accepted": [
+            "Betty McCollum",
+            "McCollum"
+          ],
+          "name": "Betty McCollum"
+        },
+        "5": {
+          "accepted": [
+            "Ilhan Omar",
+            "Omar"
+          ],
+          "name": "Ilhan Omar"
+        },
+        "6": {
+          "accepted": [
+            "Tom Emmer",
+            "Emmer"
+          ],
+          "name": "Tom Emmer"
+        },
+        "7": {
+          "accepted": [
+            "Michelle Fischbach",
+            "Fischbach"
+          ],
+          "name": "Michelle Fischbach"
+        },
+        "8": {
+          "accepted": [
+            "Pete Stauber",
+            "Stauber"
+          ],
+          "name": "Pete Stauber"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Amy Klobuchar",
+            "Klobuchar"
+          ],
+          "name": "Amy Klobuchar"
+        },
+        {
+          "accepted": [
+            "Tina Smith",
+            "Smith"
+          ],
+          "name": "Tina Smith"
+        }
+      ]
+    },
+    "MO": {
+      "governor": {
+        "accepted": [
+          "Mike Kehoe",
+          "Kehoe"
+        ],
+        "name": "Mike Kehoe"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Wesley Bell",
+            "Bell"
+          ],
+          "name": "Wesley Bell"
+        },
+        "2": {
+          "accepted": [
+            "Ann Wagner",
+            "Wagner"
+          ],
+          "name": "Ann Wagner"
+        },
+        "3": {
+          "accepted": [
+            "Robert F. Onder",
+            "Onder"
+          ],
+          "name": "Robert F. Onder"
+        },
+        "4": {
+          "accepted": [
+            "Mark Alford",
+            "Alford"
+          ],
+          "name": "Mark Alford"
+        },
+        "5": {
+          "accepted": [
+            "Emanuel Cleaver",
+            "Cleaver"
+          ],
+          "name": "Emanuel Cleaver"
+        },
+        "6": {
+          "accepted": [
+            "Sam Graves",
+            "Graves"
+          ],
+          "name": "Sam Graves"
+        },
+        "7": {
+          "accepted": [
+            "Eric Burlison",
+            "Burlison"
+          ],
+          "name": "Eric Burlison"
+        },
+        "8": {
+          "accepted": [
+            "Jason Smith",
+            "Smith"
+          ],
+          "name": "Jason Smith"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Eric Schmitt",
+            "Schmitt"
+          ],
+          "name": "Eric Schmitt"
+        },
+        {
+          "accepted": [
+            "Josh Hawley",
+            "Hawley"
+          ],
+          "name": "Josh Hawley"
+        }
+      ]
+    },
+    "MS": {
+      "governor": {
+        "accepted": [
+          "Tate Reeves",
+          "Reeves"
+        ],
+        "name": "Tate Reeves"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Trent Kelly",
+            "Kelly"
+          ],
+          "name": "Trent Kelly"
+        },
+        "2": {
+          "accepted": [
+            "Bennie G. Thompson",
+            "Thompson"
+          ],
+          "name": "Bennie G. Thompson"
+        },
+        "3": {
+          "accepted": [
+            "Michael Guest",
+            "Guest"
+          ],
+          "name": "Michael Guest"
+        },
+        "4": {
+          "accepted": [
+            "Mike Ezell",
+            "Ezell"
+          ],
+          "name": "Mike Ezell"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Cindy Hyde-Smith",
+            "Hyde-Smith"
+          ],
+          "name": "Cindy Hyde-Smith"
+        },
+        {
+          "accepted": [
+            "Roger F. Wicker",
+            "Wicker"
+          ],
+          "name": "Roger F. Wicker"
+        }
+      ]
+    },
+    "MT": {
+      "governor": {
+        "accepted": [
+          "Greg Gianforte",
+          "Gianforte"
+        ],
+        "name": "Greg Gianforte"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Ryan K. Zinke",
+            "Zinke"
+          ],
+          "name": "Ryan K. Zinke"
+        },
+        "2": {
+          "accepted": [
+            "Troy Downing",
+            "Downing"
+          ],
+          "name": "Troy Downing"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Steve Daines",
+            "Daines"
+          ],
+          "name": "Steve Daines"
+        },
+        {
+          "accepted": [
+            "Tim Sheehy",
+            "Sheehy"
+          ],
+          "name": "Tim Sheehy"
+        }
+      ]
+    },
+    "NC": {
+      "governor": {
+        "accepted": [
+          "Josh Stein",
+          "Stein"
+        ],
+        "name": "Josh Stein"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Donald G. Davis",
+            "Davis"
+          ],
+          "name": "Donald G. Davis"
+        },
+        "10": {
+          "accepted": [
+            "Pat Harrigan",
+            "Harrigan"
+          ],
+          "name": "Pat Harrigan"
+        },
+        "11": {
+          "accepted": [
+            "Chuck Edwards",
+            "Edwards"
+          ],
+          "name": "Chuck Edwards"
+        },
+        "12": {
+          "accepted": [
+            "Alma S. Adams",
+            "Adams"
+          ],
+          "name": "Alma S. Adams"
+        },
+        "13": {
+          "accepted": [
+            "Brad Knott",
+            "Knott"
+          ],
+          "name": "Brad Knott"
+        },
+        "14": {
+          "accepted": [
+            "Tim Moore",
+            "Moore"
+          ],
+          "name": "Tim Moore"
+        },
+        "2": {
+          "accepted": [
+            "Deborah K. Ross",
+            "Ross"
+          ],
+          "name": "Deborah K. Ross"
+        },
+        "3": {
+          "accepted": [
+            "Gregory F. Murphy",
+            "Murphy"
+          ],
+          "name": "Gregory F. Murphy"
+        },
+        "4": {
+          "accepted": [
+            "Valerie P. Foushee",
+            "Foushee"
+          ],
+          "name": "Valerie P. Foushee"
+        },
+        "5": {
+          "accepted": [
+            "Virginia Foxx",
+            "Foxx"
+          ],
+          "name": "Virginia Foxx"
+        },
+        "6": {
+          "accepted": [
+            "Addison P. McDowell",
+            "McDowell"
+          ],
+          "name": "Addison P. McDowell"
+        },
+        "7": {
+          "accepted": [
+            "David Rouzer",
+            "Rouzer"
+          ],
+          "name": "David Rouzer"
+        },
+        "8": {
+          "accepted": [
+            "Mark Harris",
+            "Harris"
+          ],
+          "name": "Mark Harris"
+        },
+        "9": {
+          "accepted": [
+            "Richard Hudson",
+            "Hudson"
+          ],
+          "name": "Richard Hudson"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Ted Budd",
+            "Budd"
+          ],
+          "name": "Ted Budd"
+        },
+        {
+          "accepted": [
+            "Thomas Tillis",
+            "Tillis"
+          ],
+          "name": "Thomas Tillis"
+        }
+      ]
+    },
+    "ND": {
+      "governor": {
+        "accepted": [
+          "Kelly Armstrong",
+          "Armstrong"
+        ],
+        "name": "Kelly Armstrong"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John Hoeven",
+            "Hoeven"
+          ],
+          "name": "John Hoeven"
+        },
+        {
+          "accepted": [
+            "Kevin Cramer",
+            "Cramer"
+          ],
+          "name": "Kevin Cramer"
+        }
+      ]
+    },
+    "NE": {
+      "governor": {
+        "accepted": [
+          "Jim Pillen",
+          "Pillen"
+        ],
+        "name": "Jim Pillen"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Mike Flood",
+            "Flood"
+          ],
+          "name": "Mike Flood"
+        },
+        "2": {
+          "accepted": [
+            "Don Bacon",
+            "Bacon"
+          ],
+          "name": "Don Bacon"
+        },
+        "3": {
+          "accepted": [
+            "Adrian Smith",
+            "Smith"
+          ],
+          "name": "Adrian Smith"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Deb Fischer",
+            "Fischer"
+          ],
+          "name": "Deb Fischer"
+        },
+        {
+          "accepted": [
+            "Pete Ricketts",
+            "Ricketts"
+          ],
+          "name": "Pete Ricketts"
+        }
+      ]
+    },
+    "NH": {
+      "governor": {
+        "accepted": [
+          "Kelly Ayotte",
+          "Ayotte"
+        ],
+        "name": "Kelly Ayotte"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Chris Pappas",
+            "Pappas"
+          ],
+          "name": "Chris Pappas"
+        },
+        "2": {
+          "accepted": [
+            "Maggie Goodlander",
+            "Goodlander"
+          ],
+          "name": "Maggie Goodlander"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jeanne Shaheen",
+            "Shaheen"
+          ],
+          "name": "Jeanne Shaheen"
+        },
+        {
+          "accepted": [
+            "Margaret Wood Hassan",
+            "Hassan"
+          ],
+          "name": "Margaret Wood Hassan"
+        }
+      ]
+    },
+    "NJ": {
+      "governor": {
+        "accepted": [
+          "Mikie Sherrill",
+          "Sherrill"
+        ],
+        "name": "Mikie Sherrill"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Donald Norcross",
+            "Norcross"
+          ],
+          "name": "Donald Norcross"
+        },
+        "10": {
+          "accepted": [
+            "LaMonica McIver",
+            "McIver"
+          ],
+          "name": "LaMonica McIver"
+        },
+        "11": {
+          "accepted": [
+            "Analilia Mejia",
+            "Mejia"
+          ],
+          "name": "Analilia Mejia"
+        },
+        "12": {
+          "accepted": [
+            "Bonnie Watson Coleman",
+            "Coleman"
+          ],
+          "name": "Bonnie Watson Coleman"
+        },
+        "2": {
+          "accepted": [
+            "Jefferson Van Drew",
+            "Drew"
+          ],
+          "name": "Jefferson Van Drew"
+        },
+        "3": {
+          "accepted": [
+            "Herbert C. Conaway",
+            "Conaway"
+          ],
+          "name": "Herbert C. Conaway"
+        },
+        "4": {
+          "accepted": [
+            "Christopher H. Smith",
+            "Smith"
+          ],
+          "name": "Christopher H. Smith"
+        },
+        "5": {
+          "accepted": [
+            "Josh Gottheimer",
+            "Gottheimer"
+          ],
+          "name": "Josh Gottheimer"
+        },
+        "6": {
+          "accepted": [
+            "Frank Pallone",
+            "Pallone"
+          ],
+          "name": "Frank Pallone"
+        },
+        "7": {
+          "accepted": [
+            "Thomas H. Kean",
+            "Kean"
+          ],
+          "name": "Thomas H. Kean"
+        },
+        "8": {
+          "accepted": [
+            "Robert Menendez",
+            "Menendez"
+          ],
+          "name": "Robert Menendez"
+        },
+        "9": {
+          "accepted": [
+            "Nellie Pou",
+            "Pou"
+          ],
+          "name": "Nellie Pou"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Andy Kim",
+            "Kim"
+          ],
+          "name": "Andy Kim"
+        },
+        {
+          "accepted": [
+            "Cory A. Booker",
+            "Booker"
+          ],
+          "name": "Cory A. Booker"
+        }
+      ]
+    },
+    "NM": {
+      "governor": {
+        "accepted": [
+          "Michelle Lujan Grisham",
+          "Grisham"
+        ],
+        "name": "Michelle Lujan Grisham"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Melanie A. Stansbury",
+            "Stansbury"
+          ],
+          "name": "Melanie A. Stansbury"
+        },
+        "2": {
+          "accepted": [
+            "Gabe Vasquez",
+            "Vasquez"
+          ],
+          "name": "Gabe Vasquez"
+        },
+        "3": {
+          "accepted": [
+            "Teresa Leger Fernandez",
+            "Fernandez"
+          ],
+          "name": "Teresa Leger Fernandez"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Ben Ray Luj\u00e1n",
+            "Luj\u00e1n"
+          ],
+          "name": "Ben Ray Luj\u00e1n"
+        },
+        {
+          "accepted": [
+            "Martin Heinrich",
+            "Heinrich"
+          ],
+          "name": "Martin Heinrich"
+        }
+      ]
+    },
+    "NV": {
+      "governor": {
+        "accepted": [
+          "Joe Lombardo",
+          "Lombardo"
+        ],
+        "name": "Joe Lombardo"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Dina Titus",
+            "Titus"
+          ],
+          "name": "Dina Titus"
+        },
+        "2": {
+          "accepted": [
+            "Mark E. Amodei",
+            "Amodei"
+          ],
+          "name": "Mark E. Amodei"
+        },
+        "3": {
+          "accepted": [
+            "Susie Lee",
+            "Lee"
+          ],
+          "name": "Susie Lee"
+        },
+        "4": {
+          "accepted": [
+            "Steven Horsford",
+            "Horsford"
+          ],
+          "name": "Steven Horsford"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Catherine Cortez Masto",
+            "Masto"
+          ],
+          "name": "Catherine Cortez Masto"
+        },
+        {
+          "accepted": [
+            "Jacky Rosen",
+            "Rosen"
+          ],
+          "name": "Jacky Rosen"
+        }
+      ]
+    },
+    "NY": {
+      "governor": {
+        "accepted": [
+          "Kathy Hochul",
+          "Hochul"
+        ],
+        "name": "Kathy Hochul"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Nick LaLota",
+            "LaLota"
+          ],
+          "name": "Nick LaLota"
+        },
+        "10": {
+          "accepted": [
+            "Daniel S. Goldman",
+            "Goldman"
+          ],
+          "name": "Daniel S. Goldman"
+        },
+        "11": {
+          "accepted": [
+            "Nicole Malliotakis",
+            "Malliotakis"
+          ],
+          "name": "Nicole Malliotakis"
+        },
+        "12": {
+          "accepted": [
+            "Jerrold Nadler",
+            "Nadler"
+          ],
+          "name": "Jerrold Nadler"
+        },
+        "13": {
+          "accepted": [
+            "Adriano Espaillat",
+            "Espaillat"
+          ],
+          "name": "Adriano Espaillat"
+        },
+        "14": {
+          "accepted": [
+            "Alexandria Ocasio-Cortez",
+            "Ocasio-Cortez"
+          ],
+          "name": "Alexandria Ocasio-Cortez"
+        },
+        "15": {
+          "accepted": [
+            "Ritchie Torres",
+            "Torres"
+          ],
+          "name": "Ritchie Torres"
+        },
+        "16": {
+          "accepted": [
+            "George Latimer",
+            "Latimer"
+          ],
+          "name": "George Latimer"
+        },
+        "17": {
+          "accepted": [
+            "Michael Lawler",
+            "Lawler"
+          ],
+          "name": "Michael Lawler"
+        },
+        "18": {
+          "accepted": [
+            "Patrick Ryan",
+            "Ryan"
+          ],
+          "name": "Patrick Ryan"
+        },
+        "19": {
+          "accepted": [
+            "Josh Riley",
+            "Riley"
+          ],
+          "name": "Josh Riley"
+        },
+        "2": {
+          "accepted": [
+            "Andrew R. Garbarino",
+            "Garbarino"
+          ],
+          "name": "Andrew R. Garbarino"
+        },
+        "20": {
+          "accepted": [
+            "Paul Tonko",
+            "Tonko"
+          ],
+          "name": "Paul Tonko"
+        },
+        "21": {
+          "accepted": [
+            "Elise M. Stefanik",
+            "Stefanik"
+          ],
+          "name": "Elise M. Stefanik"
+        },
+        "22": {
+          "accepted": [
+            "John W. Mannion",
+            "Mannion"
+          ],
+          "name": "John W. Mannion"
+        },
+        "23": {
+          "accepted": [
+            "Nicholas A. Langworthy",
+            "Langworthy"
+          ],
+          "name": "Nicholas A. Langworthy"
+        },
+        "24": {
+          "accepted": [
+            "Claudia Tenney",
+            "Tenney"
+          ],
+          "name": "Claudia Tenney"
+        },
+        "25": {
+          "accepted": [
+            "Joseph D. Morelle",
+            "Morelle"
+          ],
+          "name": "Joseph D. Morelle"
+        },
+        "26": {
+          "accepted": [
+            "Timothy M. Kennedy",
+            "Kennedy"
+          ],
+          "name": "Timothy M. Kennedy"
+        },
+        "3": {
+          "accepted": [
+            "Thomas R. Suozzi",
+            "Suozzi"
+          ],
+          "name": "Thomas R. Suozzi"
+        },
+        "4": {
+          "accepted": [
+            "Laura Gillen",
+            "Gillen"
+          ],
+          "name": "Laura Gillen"
+        },
+        "5": {
+          "accepted": [
+            "Gregory W. Meeks",
+            "Meeks"
+          ],
+          "name": "Gregory W. Meeks"
+        },
+        "6": {
+          "accepted": [
+            "Grace Meng",
+            "Meng"
+          ],
+          "name": "Grace Meng"
+        },
+        "7": {
+          "accepted": [
+            "Nydia M. Vel\u00e1zquez",
+            "Vel\u00e1zquez"
+          ],
+          "name": "Nydia M. Vel\u00e1zquez"
+        },
+        "8": {
+          "accepted": [
+            "Hakeem S. Jeffries",
+            "Jeffries"
+          ],
+          "name": "Hakeem S. Jeffries"
+        },
+        "9": {
+          "accepted": [
+            "Yvette D. Clarke",
+            "Clarke"
+          ],
+          "name": "Yvette D. Clarke"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Charles E. Schumer",
+            "Schumer"
+          ],
+          "name": "Charles E. Schumer"
+        },
+        {
+          "accepted": [
+            "Kirsten E. Gillibrand",
+            "Gillibrand"
+          ],
+          "name": "Kirsten E. Gillibrand"
+        }
+      ]
+    },
+    "OH": {
+      "governor": {
+        "accepted": [
+          "Mike DeWine",
+          "DeWine"
+        ],
+        "name": "Mike DeWine"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Greg Landsman",
+            "Landsman"
+          ],
+          "name": "Greg Landsman"
+        },
+        "10": {
+          "accepted": [
+            "Michael R. Turner",
+            "Turner"
+          ],
+          "name": "Michael R. Turner"
+        },
+        "11": {
+          "accepted": [
+            "Shontel M. Brown",
+            "Brown"
+          ],
+          "name": "Shontel M. Brown"
+        },
+        "12": {
+          "accepted": [
+            "Troy Balderson",
+            "Balderson"
+          ],
+          "name": "Troy Balderson"
+        },
+        "13": {
+          "accepted": [
+            "Emilia Strong Sykes",
+            "Sykes"
+          ],
+          "name": "Emilia Strong Sykes"
+        },
+        "14": {
+          "accepted": [
+            "David P. Joyce",
+            "Joyce"
+          ],
+          "name": "David P. Joyce"
+        },
+        "15": {
+          "accepted": [
+            "Mike Carey",
+            "Carey"
+          ],
+          "name": "Mike Carey"
+        },
+        "2": {
+          "accepted": [
+            "David J. Taylor",
+            "Taylor"
+          ],
+          "name": "David J. Taylor"
+        },
+        "3": {
+          "accepted": [
+            "Joyce Beatty",
+            "Beatty"
+          ],
+          "name": "Joyce Beatty"
+        },
+        "4": {
+          "accepted": [
+            "Jim Jordan",
+            "Jordan"
+          ],
+          "name": "Jim Jordan"
+        },
+        "5": {
+          "accepted": [
+            "Robert E. Latta",
+            "Latta"
+          ],
+          "name": "Robert E. Latta"
+        },
+        "6": {
+          "accepted": [
+            "Michael A. Rulli",
+            "Rulli"
+          ],
+          "name": "Michael A. Rulli"
+        },
+        "7": {
+          "accepted": [
+            "Max L. Miller",
+            "Miller"
+          ],
+          "name": "Max L. Miller"
+        },
+        "8": {
+          "accepted": [
+            "Warren Davidson",
+            "Davidson"
+          ],
+          "name": "Warren Davidson"
+        },
+        "9": {
+          "accepted": [
+            "Marcy Kaptur",
+            "Kaptur"
+          ],
+          "name": "Marcy Kaptur"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Bernie Moreno",
+            "Moreno"
+          ],
+          "name": "Bernie Moreno"
+        },
+        {
+          "accepted": [
+            "Sherrod Brown",
+            "Brown"
+          ],
+          "name": "Sherrod Brown"
+        }
+      ]
+    },
+    "OK": {
+      "governor": {
+        "accepted": [
+          "Kevin Stitt",
+          "Stitt"
+        ],
+        "name": "Kevin Stitt"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Mark Tedford",
+            "Tedford"
+          ],
+          "name": "Mark Tedford"
+        },
+        "2": {
+          "accepted": [
+            "Josh Brecheen",
+            "Brecheen"
+          ],
+          "name": "Josh Brecheen"
+        },
+        "3": {
+          "accepted": [
+            "Frank D. Lucas",
+            "Lucas"
+          ],
+          "name": "Frank D. Lucas"
+        },
+        "4": {
+          "accepted": [
+            "Tom Cole",
+            "Cole"
+          ],
+          "name": "Tom Cole"
+        },
+        "5": {
+          "accepted": [
+            "Stephanie I. Bice",
+            "Bice"
+          ],
+          "name": "Stephanie I. Bice"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "James Lankford",
+            "Lankford"
+          ],
+          "name": "James Lankford"
+        },
+        {
+          "accepted": [
+            "Kevin Hern",
+            "Hern"
+          ],
+          "name": "Kevin Hern"
+        }
+      ]
+    },
+    "OR": {
+      "governor": {
+        "accepted": [
+          "Tina Kotek",
+          "Kotek"
+        ],
+        "name": "Tina Kotek"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Suzanne Bonamici",
+            "Bonamici"
+          ],
+          "name": "Suzanne Bonamici"
+        },
+        "2": {
+          "accepted": [
+            "Cliff Bentz",
+            "Bentz"
+          ],
+          "name": "Cliff Bentz"
+        },
+        "3": {
+          "accepted": [
+            "Maxine Dexter",
+            "Dexter"
+          ],
+          "name": "Maxine Dexter"
+        },
+        "4": {
+          "accepted": [
+            "Val T. Hoyle",
+            "Hoyle"
+          ],
+          "name": "Val T. Hoyle"
+        },
+        "5": {
+          "accepted": [
+            "Janelle S. Bynum",
+            "Bynum"
+          ],
+          "name": "Janelle S. Bynum"
+        },
+        "6": {
+          "accepted": [
+            "Andrea Salinas",
+            "Salinas"
+          ],
+          "name": "Andrea Salinas"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jeff Merkley",
+            "Merkley"
+          ],
+          "name": "Jeff Merkley"
+        },
+        {
+          "accepted": [
+            "Ron Wyden",
+            "Wyden"
+          ],
+          "name": "Ron Wyden"
+        }
+      ]
+    },
+    "PA": {
+      "governor": {
+        "accepted": [
+          "Josh Shapiro",
+          "Shapiro"
+        ],
+        "name": "Josh Shapiro"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Brian K. Fitzpatrick",
+            "Fitzpatrick"
+          ],
+          "name": "Brian K. Fitzpatrick"
+        },
+        "10": {
+          "accepted": [
+            "Scott Perry",
+            "Perry"
+          ],
+          "name": "Scott Perry"
+        },
+        "11": {
+          "accepted": [
+            "Lloyd Smucker",
+            "Smucker"
+          ],
+          "name": "Lloyd Smucker"
+        },
+        "12": {
+          "accepted": [
+            "Summer L. Lee",
+            "Lee"
+          ],
+          "name": "Summer L. Lee"
+        },
+        "13": {
+          "accepted": [
+            "John Joyce",
+            "Joyce"
+          ],
+          "name": "John Joyce"
+        },
+        "14": {
+          "accepted": [
+            "Guy Reschenthaler",
+            "Reschenthaler"
+          ],
+          "name": "Guy Reschenthaler"
+        },
+        "15": {
+          "accepted": [
+            "Glenn Thompson",
+            "Thompson"
+          ],
+          "name": "Glenn Thompson"
+        },
+        "16": {
+          "accepted": [
+            "Mike Kelly",
+            "Kelly"
+          ],
+          "name": "Mike Kelly"
+        },
+        "17": {
+          "accepted": [
+            "Christopher R. Deluzio",
+            "Deluzio"
+          ],
+          "name": "Christopher R. Deluzio"
+        },
+        "2": {
+          "accepted": [
+            "Brendan F. Boyle",
+            "Boyle"
+          ],
+          "name": "Brendan F. Boyle"
+        },
+        "3": {
+          "accepted": [
+            "Dwight Evans",
+            "Evans"
+          ],
+          "name": "Dwight Evans"
+        },
+        "4": {
+          "accepted": [
+            "Madeleine Dean",
+            "Dean"
+          ],
+          "name": "Madeleine Dean"
+        },
+        "5": {
+          "accepted": [
+            "Mary Gay Scanlon",
+            "Scanlon"
+          ],
+          "name": "Mary Gay Scanlon"
+        },
+        "6": {
+          "accepted": [
+            "Chrissy Houlahan",
+            "Houlahan"
+          ],
+          "name": "Chrissy Houlahan"
+        },
+        "7": {
+          "accepted": [
+            "Ryan Mackenzie",
+            "Mackenzie"
+          ],
+          "name": "Ryan Mackenzie"
+        },
+        "8": {
+          "accepted": [
+            "Robert P. Bresnahan",
+            "Bresnahan"
+          ],
+          "name": "Robert P. Bresnahan"
+        },
+        "9": {
+          "accepted": [
+            "Daniel Meuser",
+            "Meuser"
+          ],
+          "name": "Daniel Meuser"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "David McCormick",
+            "McCormick"
+          ],
+          "name": "David McCormick"
+        },
+        {
+          "accepted": [
+            "John Fetterman",
+            "Fetterman"
+          ],
+          "name": "John Fetterman"
+        }
+      ]
+    },
+    "RI": {
+      "governor": {
+        "accepted": [
+          "Dan McKee",
+          "McKee"
+        ],
+        "name": "Dan McKee"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Gabe Amo",
+            "Amo"
+          ],
+          "name": "Gabe Amo"
+        },
+        "2": {
+          "accepted": [
+            "Seth Magaziner",
+            "Magaziner"
+          ],
+          "name": "Seth Magaziner"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Jack Reed",
+            "Reed"
+          ],
+          "name": "Jack Reed"
+        },
+        {
+          "accepted": [
+            "Sheldon Whitehouse",
+            "Whitehouse"
+          ],
+          "name": "Sheldon Whitehouse"
+        }
+      ]
+    },
+    "SC": {
+      "governor": {
+        "accepted": [
+          "Henry McMaster",
+          "McMaster"
+        ],
+        "name": "Henry McMaster"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Nancy Mace",
+            "Mace"
+          ],
+          "name": "Nancy Mace"
+        },
+        "2": {
+          "accepted": [
+            "Joe Wilson",
+            "Wilson"
+          ],
+          "name": "Joe Wilson"
+        },
+        "3": {
+          "accepted": [
+            "Sheri Biggs",
+            "Biggs"
+          ],
+          "name": "Sheri Biggs"
+        },
+        "4": {
+          "accepted": [
+            "William R. Timmons",
+            "Timmons"
+          ],
+          "name": "William R. Timmons"
+        },
+        "5": {
+          "accepted": [
+            "Ralph Norman",
+            "Norman"
+          ],
+          "name": "Ralph Norman"
+        },
+        "6": {
+          "accepted": [
+            "James E. Clyburn",
+            "Clyburn"
+          ],
+          "name": "James E. Clyburn"
+        },
+        "7": {
+          "accepted": [
+            "Russell Fry",
+            "Fry"
+          ],
+          "name": "Russell Fry"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Darline Graham",
+            "Graham"
+          ],
+          "name": "Darline Graham"
+        },
+        {
+          "accepted": [
+            "Tim Scott",
+            "Scott"
+          ],
+          "name": "Tim Scott"
+        }
+      ]
+    },
+    "SD": {
+      "governor": {
+        "accepted": [
+          "Larry Rhoden",
+          "Rhoden"
+        ],
+        "name": "Larry Rhoden"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John Thune",
+            "Thune"
+          ],
+          "name": "John Thune"
+        },
+        {
+          "accepted": [
+            "Mike Rounds",
+            "Rounds"
+          ],
+          "name": "Mike Rounds"
+        }
+      ]
+    },
+    "TN": {
+      "governor": {
+        "accepted": [
+          "Bill Lee",
+          "Lee"
+        ],
+        "name": "Bill Lee"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Diana Harshbarger",
+            "Harshbarger"
+          ],
+          "name": "Diana Harshbarger"
+        },
+        "2": {
+          "accepted": [
+            "Tim Burchett",
+            "Burchett"
+          ],
+          "name": "Tim Burchett"
+        },
+        "3": {
+          "accepted": [
+            "Charles J. \"Chuck\" Fleischmann",
+            "Fleischmann"
+          ],
+          "name": "Charles J. \"Chuck\" Fleischmann"
+        },
+        "4": {
+          "accepted": [
+            "Scott DesJarlais",
+            "DesJarlais"
+          ],
+          "name": "Scott DesJarlais"
+        },
+        "5": {
+          "accepted": [
+            "Andrew Ogles",
+            "Ogles"
+          ],
+          "name": "Andrew Ogles"
+        },
+        "6": {
+          "accepted": [
+            "John W. Rose",
+            "Rose"
+          ],
+          "name": "John W. Rose"
+        },
+        "7": {
+          "accepted": [
+            "Matt Van Epps",
+            "Epps"
+          ],
+          "name": "Matt Van Epps"
+        },
+        "8": {
+          "accepted": [
+            "David Kustoff",
+            "Kustoff"
+          ],
+          "name": "David Kustoff"
+        },
+        "9": {
+          "accepted": [
+            "Steve Cohen",
+            "Cohen"
+          ],
+          "name": "Steve Cohen"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Bill Hagerty",
+            "Hagerty"
+          ],
+          "name": "Bill Hagerty"
+        },
+        {
+          "accepted": [
+            "Marsha Blackburn",
+            "Blackburn"
+          ],
+          "name": "Marsha Blackburn"
+        }
+      ]
+    },
+    "TX": {
+      "governor": {
+        "accepted": [
+          "Greg Abbott",
+          "Abbott"
+        ],
+        "name": "Greg Abbott"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Nathaniel Moran",
+            "Moran"
+          ],
+          "name": "Nathaniel Moran"
+        },
+        "10": {
+          "accepted": [
+            "Michael T. McCaul",
+            "McCaul"
+          ],
+          "name": "Michael T. McCaul"
+        },
+        "11": {
+          "accepted": [
+            "August Pfluger",
+            "Pfluger"
+          ],
+          "name": "August Pfluger"
+        },
+        "12": {
+          "accepted": [
+            "Craig A. Goldman",
+            "Goldman"
+          ],
+          "name": "Craig A. Goldman"
+        },
+        "13": {
+          "accepted": [
+            "Ronny Jackson",
+            "Jackson"
+          ],
+          "name": "Ronny Jackson"
+        },
+        "14": {
+          "accepted": [
+            "Randy K. Sr. Weber",
+            "Weber"
+          ],
+          "name": "Randy K. Sr. Weber"
+        },
+        "15": {
+          "accepted": [
+            "Monica De La Cruz",
+            "Cruz"
+          ],
+          "name": "Monica De La Cruz"
+        },
+        "16": {
+          "accepted": [
+            "Veronica Escobar",
+            "Escobar"
+          ],
+          "name": "Veronica Escobar"
+        },
+        "17": {
+          "accepted": [
+            "Pete Sessions",
+            "Sessions"
+          ],
+          "name": "Pete Sessions"
+        },
+        "18": {
+          "accepted": [
+            "Christian D. Menefee",
+            "Menefee"
+          ],
+          "name": "Christian D. Menefee"
+        },
+        "19": {
+          "accepted": [
+            "Jodey C. Arrington",
+            "Arrington"
+          ],
+          "name": "Jodey C. Arrington"
+        },
+        "2": {
+          "accepted": [
+            "Dan Crenshaw",
+            "Crenshaw"
+          ],
+          "name": "Dan Crenshaw"
+        },
+        "20": {
+          "accepted": [
+            "Joaquin Castro",
+            "Castro"
+          ],
+          "name": "Joaquin Castro"
+        },
+        "21": {
+          "accepted": [
+            "Chip Roy",
+            "Roy"
+          ],
+          "name": "Chip Roy"
+        },
+        "22": {
+          "accepted": [
+            "Troy E. Nehls",
+            "Nehls"
+          ],
+          "name": "Troy E. Nehls"
+        },
+        "24": {
+          "accepted": [
+            "Beth Van Duyne",
+            "Duyne"
+          ],
+          "name": "Beth Van Duyne"
+        },
+        "25": {
+          "accepted": [
+            "Roger Williams",
+            "Williams"
+          ],
+          "name": "Roger Williams"
+        },
+        "26": {
+          "accepted": [
+            "Brandon Gill",
+            "Gill"
+          ],
+          "name": "Brandon Gill"
+        },
+        "27": {
+          "accepted": [
+            "Michael Cloud",
+            "Cloud"
+          ],
+          "name": "Michael Cloud"
+        },
+        "28": {
+          "accepted": [
+            "Henry Cuellar",
+            "Cuellar"
+          ],
+          "name": "Henry Cuellar"
+        },
+        "29": {
+          "accepted": [
+            "Sylvia R. Garcia",
+            "Garcia"
+          ],
+          "name": "Sylvia R. Garcia"
+        },
+        "3": {
+          "accepted": [
+            "Keith Self",
+            "Self"
+          ],
+          "name": "Keith Self"
+        },
+        "30": {
+          "accepted": [
+            "Jasmine Crockett",
+            "Crockett"
+          ],
+          "name": "Jasmine Crockett"
+        },
+        "31": {
+          "accepted": [
+            "John R. Carter",
+            "Carter"
+          ],
+          "name": "John R. Carter"
+        },
+        "32": {
+          "accepted": [
+            "Julie Johnson",
+            "Johnson"
+          ],
+          "name": "Julie Johnson"
+        },
+        "33": {
+          "accepted": [
+            "Marc A. Veasey",
+            "Veasey"
+          ],
+          "name": "Marc A. Veasey"
+        },
+        "34": {
+          "accepted": [
+            "Vicente Gonzalez",
+            "Gonzalez"
+          ],
+          "name": "Vicente Gonzalez"
+        },
+        "35": {
+          "accepted": [
+            "Greg Casar",
+            "Casar"
+          ],
+          "name": "Greg Casar"
+        },
+        "36": {
+          "accepted": [
+            "Brian Babin",
+            "Babin"
+          ],
+          "name": "Brian Babin"
+        },
+        "37": {
+          "accepted": [
+            "Lloyd Doggett",
+            "Doggett"
+          ],
+          "name": "Lloyd Doggett"
+        },
+        "38": {
+          "accepted": [
+            "Wesley Hunt",
+            "Hunt"
+          ],
+          "name": "Wesley Hunt"
+        },
+        "4": {
+          "accepted": [
+            "Pat Fallon",
+            "Fallon"
+          ],
+          "name": "Pat Fallon"
+        },
+        "5": {
+          "accepted": [
+            "Lance Gooden",
+            "Gooden"
+          ],
+          "name": "Lance Gooden"
+        },
+        "6": {
+          "accepted": [
+            "Jake Ellzey",
+            "Ellzey"
+          ],
+          "name": "Jake Ellzey"
+        },
+        "7": {
+          "accepted": [
+            "Lizzie Fletcher",
+            "Fletcher"
+          ],
+          "name": "Lizzie Fletcher"
+        },
+        "8": {
+          "accepted": [
+            "Morgan Luttrell",
+            "Luttrell"
+          ],
+          "name": "Morgan Luttrell"
+        },
+        "9": {
+          "accepted": [
+            "Al Green",
+            "Green"
+          ],
+          "name": "Al Green"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John Cornyn",
+            "Cornyn"
+          ],
+          "name": "John Cornyn"
+        },
+        {
+          "accepted": [
+            "Ted Cruz",
+            "Cruz"
+          ],
+          "name": "Ted Cruz"
+        }
+      ]
+    },
+    "UT": {
+      "governor": {
+        "accepted": [
+          "Spencer Cox",
+          "Cox"
+        ],
+        "name": "Spencer Cox"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Blake D. Moore",
+            "Moore"
+          ],
+          "name": "Blake D. Moore"
+        },
+        "2": {
+          "accepted": [
+            "Celeste Maloy",
+            "Maloy"
+          ],
+          "name": "Celeste Maloy"
+        },
+        "3": {
+          "accepted": [
+            "Mike Kennedy",
+            "Kennedy"
+          ],
+          "name": "Mike Kennedy"
+        },
+        "4": {
+          "accepted": [
+            "Burgess Owens",
+            "Owens"
+          ],
+          "name": "Burgess Owens"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "John R. Curtis",
+            "Curtis"
+          ],
+          "name": "John R. Curtis"
+        },
+        {
+          "accepted": [
+            "Mike Lee",
+            "Lee"
+          ],
+          "name": "Mike Lee"
+        }
+      ]
+    },
+    "VA": {
+      "governor": {
+        "accepted": [
+          "Abigail Spanberger",
+          "Spanberger"
+        ],
+        "name": "Abigail Spanberger"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Robert J. Wittman",
+            "Wittman"
+          ],
+          "name": "Robert J. Wittman"
+        },
+        "10": {
+          "accepted": [
+            "Suhas Subramanyam",
+            "Subramanyam"
+          ],
+          "name": "Suhas Subramanyam"
+        },
+        "11": {
+          "accepted": [
+            "James R. Walkinshaw",
+            "Walkinshaw"
+          ],
+          "name": "James R. Walkinshaw"
+        },
+        "2": {
+          "accepted": [
+            "Jennifer A. Kiggans",
+            "Kiggans"
+          ],
+          "name": "Jennifer A. Kiggans"
+        },
+        "3": {
+          "accepted": [
+            "Robert C. \"Bobby\" Scott",
+            "Scott"
+          ],
+          "name": "Robert C. \"Bobby\" Scott"
+        },
+        "4": {
+          "accepted": [
+            "Jennifer L. McClellan",
+            "McClellan"
+          ],
+          "name": "Jennifer L. McClellan"
+        },
+        "5": {
+          "accepted": [
+            "John J. McGuire",
+            "McGuire"
+          ],
+          "name": "John J. McGuire"
+        },
+        "6": {
+          "accepted": [
+            "Ben Cline",
+            "Cline"
+          ],
+          "name": "Ben Cline"
+        },
+        "7": {
+          "accepted": [
+            "Eugene Simon Vindman",
+            "Vindman"
+          ],
+          "name": "Eugene Simon Vindman"
+        },
+        "8": {
+          "accepted": [
+            "Donald S. Beyer",
+            "Beyer"
+          ],
+          "name": "Donald S. Beyer"
+        },
+        "9": {
+          "accepted": [
+            "H. Morgan Griffith",
+            "Griffith"
+          ],
+          "name": "H. Morgan Griffith"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Mark R. Warner",
+            "Warner"
+          ],
+          "name": "Mark R. Warner"
+        },
+        {
+          "accepted": [
+            "Tim Kaine",
+            "Kaine"
+          ],
+          "name": "Tim Kaine"
+        }
+      ]
+    },
+    "VT": {
+      "governor": {
+        "accepted": [
+          "Phil Scott",
+          "Scott"
+        ],
+        "name": "Phil Scott"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Bernard Sanders",
+            "Sanders"
+          ],
+          "name": "Bernard Sanders"
+        },
+        {
+          "accepted": [
+            "Peter Welch",
+            "Welch"
+          ],
+          "name": "Peter Welch"
+        }
+      ]
+    },
+    "WA": {
+      "governor": {
+        "accepted": [
+          "Bob Ferguson",
+          "Ferguson"
+        ],
+        "name": "Bob Ferguson"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Suzan K. DelBene",
+            "DelBene"
+          ],
+          "name": "Suzan K. DelBene"
+        },
+        "10": {
+          "accepted": [
+            "Marilyn Strickland",
+            "Strickland"
+          ],
+          "name": "Marilyn Strickland"
+        },
+        "2": {
+          "accepted": [
+            "Rick Larsen",
+            "Larsen"
+          ],
+          "name": "Rick Larsen"
+        },
+        "3": {
+          "accepted": [
+            "Marie Gluesenkamp Perez",
+            "Perez"
+          ],
+          "name": "Marie Gluesenkamp Perez"
+        },
+        "4": {
+          "accepted": [
+            "Dan Newhouse",
+            "Newhouse"
+          ],
+          "name": "Dan Newhouse"
+        },
+        "5": {
+          "accepted": [
+            "Michael Baumgartner",
+            "Baumgartner"
+          ],
+          "name": "Michael Baumgartner"
+        },
+        "6": {
+          "accepted": [
+            "Emily Randall",
+            "Randall"
+          ],
+          "name": "Emily Randall"
+        },
+        "7": {
+          "accepted": [
+            "Pramila Jayapal",
+            "Jayapal"
+          ],
+          "name": "Pramila Jayapal"
+        },
+        "8": {
+          "accepted": [
+            "Kim Schrier",
+            "Schrier"
+          ],
+          "name": "Kim Schrier"
+        },
+        "9": {
+          "accepted": [
+            "Adam Smith",
+            "Smith"
+          ],
+          "name": "Adam Smith"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Maria Cantwell",
+            "Cantwell"
+          ],
+          "name": "Maria Cantwell"
+        },
+        {
+          "accepted": [
+            "Patty Murray",
+            "Murray"
+          ],
+          "name": "Patty Murray"
+        }
+      ]
+    },
+    "WI": {
+      "governor": {
+        "accepted": [
+          "Tony Evers",
+          "Evers"
+        ],
+        "name": "Tony Evers"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Bryan Steil",
+            "Steil"
+          ],
+          "name": "Bryan Steil"
+        },
+        "2": {
+          "accepted": [
+            "Mark Pocan",
+            "Pocan"
+          ],
+          "name": "Mark Pocan"
+        },
+        "3": {
+          "accepted": [
+            "Derrick Van Orden",
+            "Orden"
+          ],
+          "name": "Derrick Van Orden"
+        },
+        "4": {
+          "accepted": [
+            "Gwen Moore",
+            "Moore"
+          ],
+          "name": "Gwen Moore"
+        },
+        "5": {
+          "accepted": [
+            "Scott Fitzgerald",
+            "Fitzgerald"
+          ],
+          "name": "Scott Fitzgerald"
+        },
+        "6": {
+          "accepted": [
+            "Glenn Grothman",
+            "Grothman"
+          ],
+          "name": "Glenn Grothman"
+        },
+        "7": {
+          "accepted": [
+            "Thomas P. Tiffany",
+            "Tiffany"
+          ],
+          "name": "Thomas P. Tiffany"
+        },
+        "8": {
+          "accepted": [
+            "Tony Wied",
+            "Wied"
+          ],
+          "name": "Tony Wied"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Ron Johnson",
+            "Johnson"
+          ],
+          "name": "Ron Johnson"
+        },
+        {
+          "accepted": [
+            "Tammy Baldwin",
+            "Baldwin"
+          ],
+          "name": "Tammy Baldwin"
+        }
+      ]
+    },
+    "WV": {
+      "governor": {
+        "accepted": [
+          "Patrick Morrisey",
+          "Morrisey"
+        ],
+        "name": "Patrick Morrisey"
+      },
+      "reps_by_district": {
+        "1": {
+          "accepted": [
+            "Carol D. Miller",
+            "Miller"
+          ],
+          "name": "Carol D. Miller"
+        },
+        "2": {
+          "accepted": [
+            "Riley M. Moore",
+            "Moore"
+          ],
+          "name": "Riley M. Moore"
+        }
+      },
+      "senators": [
+        {
+          "accepted": [
+            "James C. Justice",
+            "Justice"
+          ],
+          "name": "James C. Justice"
+        },
+        {
+          "accepted": [
+            "Shelley Moore Capito",
+            "Capito"
+          ],
+          "name": "Shelley Moore Capito"
+        }
+      ]
+    },
+    "WY": {
+      "governor": {
+        "accepted": [
+          "Mark Gordon",
+          "Gordon"
+        ],
+        "name": "Mark Gordon"
+      },
+      "senators": [
+        {
+          "accepted": [
+            "Cynthia M. Lummis",
+            "Lummis"
+          ],
+          "name": "Cynthia M. Lummis"
+        },
+        {
+          "accepted": [
+            "John Barrasso",
+            "Barrasso"
+          ],
+          "name": "John Barrasso"
+        }
+      ]
+    }
+  },
+  "federal": {
+    "chief_justice": {
+      "accepted": [
+        "John Roberts",
+        "John G. Roberts, Jr.",
+        "Roberts"
+      ],
+      "name": "John Roberts"
+    },
+    "current_vice_president": {
+      "accepted": [
+        "JD Vance",
+        "Vance",
+        "J.D. Vance"
+      ],
+      "name": "JD Vance"
+    },
+    "president": {
+      "accepted": [
+        "Donald J. Trump",
+        "Donald Trump",
+        "Trump"
+      ],
+      "name": "Donald J. Trump",
+      "party": "Republican"
+    },
+    "speaker_of_house": {
+      "accepted": [
+        "Mike Johnson",
+        "Johnson",
+        "James Michael Johnson"
+      ],
+      "name": "Mike Johnson"
+    }
+  },
+  "generated_at": "2026-12-25T13:20:15Z",
+  "schema_version": 1,
+  "source": "auto-refresh"
+}
